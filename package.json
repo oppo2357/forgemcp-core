@@ -1,0 +1,30 @@
+{
+  "name": "forgemcp-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency TypeScript MCP (Model Context Protocol) stateless Streamable HTTP & JSON-RPC 2.0 server core with Origin & schema guardrails",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agents",
+    "json-rpc",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
