@@ -1,5 +1,7 @@
 # forgemcp-core
 
+[![CI](https://github.com/oppo2357/forgemcp-core/actions/workflows/ci.yml/badge.svg)](https://github.com/oppo2357/forgemcp-core/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core for **Model Context Protocol (MCP `2026-07-28`)** stateless Streamable HTTP servers.
 
 - **Interactive Browser Studio (Try Live):** [ForgeMCP Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/forgemcp/?ref=github-forgemcp-core)
